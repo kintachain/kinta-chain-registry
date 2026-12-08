@@ -1,0 +1,528 @@
+{
+  "name": "KintaChain Tokens",
+  "timestamp": "2026-12-08T00:00:00.000Z",
+  "version": {
+    "major": 1,
+    "minor": 0,
+    "patch": 0
+  },
+  "keywords": [
+    "kintachain"
+  ],
+  "tags": {
+    "wrapped": {
+      "name": "Wrapped",
+      "description": "Wrapped form of the native KINTA coin."
+    },
+    "mirror": {
+      "name": "Local copy",
+      "description": "KintaChain deployment named after an asset on another chain. Not issued or backed by its issuer."
+    },
+    "reference": {
+      "name": "Reference",
+      "description": "Named after a stock, index or commodity. No shares, backing or price feed."
+    }
+  },
+  "tokens": [
+    {
+      "chainId": 71778,
+      "address": "0xA284d9A8836f146ed83c09C9084c7aE68d0FafdA",
+      "name": "Wrapped Kinta",
+      "symbol": "WKNTA",
+      "decimals": 18,
+      "tags": [
+        "wrapped"
+      ]
+    },
+    {
+      "chainId": 71778,
+      "address": "0x48B885969977Dd9B6bf6EE5AA9Bbc6ea078f3e31",
+      "name": "Dai Stablecoin",
+      "symbol": "DAI",
+      "decimals": 18,
+      "tags": [
+        "mirror"
+      ]
+    },
+    {
+      "chainId": 71778,
+      "address": "0x1428bC07cf0977fF16d8Bb9aA03fc3b948ee297a",
+      "name": "Frax",
+      "symbol": "FRAX",
+      "decimals": 18,
+      "tags": [
+        "mirror"
+      ]
+    },
+    {
+      "chainId": 71778,
+      "address": "0xEF75636E2853C85fD53D5e6BB58dCe19Fe102430",
+      "name": "USD Coin",
+      "symbol": "USDC",
+      "decimals": 6,
+      "tags": [
+        "mirror"
+      ]
+    },
+    {
+      "chainId": 71778,
+      "address": "0x7d3024A3351F276291692aa6C3EeCc04142F77Fb",
+      "name": "Global Dollar",
+      "symbol": "USDG",
+      "decimals": 18,
+      "tags": [
+        "mirror"
+      ]
+    },
+    {
+      "chainId": 71778,
+      "address": "0xd1406608e334563E9698039c036692a98C39F608",
+      "name": "Tether USD",
+      "symbol": "USDT",
+      "decimals": 6,
+      "tags": [
+        "mirror"
+      ]
+    },
+    {
+      "chainId": 71778,
+      "address": "0x894B8aB7E608b5E99E42bF6490ed32bbEAcA72a4",
+      "name": "Wrapped Bitcoin",
+      "symbol": "WBTC",
+      "decimals": 8,
+      "tags": [
+        "mirror"
+      ]
+    },
+    {
+      "chainId": 71778,
+      "address": "0x995495C84e04C0097564944F977E8D29d85055Cd",
+      "name": "Apple Inc.",
+      "symbol": "xAAPL",
+      "decimals": 18,
+      "tags": [
+        "reference"
+      ]
+    },
+    {
+      "chainId": 71778,
+      "address": "0x05798E1C7Ee0bb6bEAD9c5b7af6aEd4034Da3781",
+      "name": "Amazon.com Inc.",
+      "symbol": "xAMZN",
+      "decimals": 18,
+      "tags": [
+        "reference"
+      ]
+    },
+    {
+      "chainId": 71778,
+      "address": "0x02AB65f520Ec99E37113488E328aEC3701CBF1dA",
+      "name": "Brent Crude Oil",
+      "symbol": "xBRENT",
+      "decimals": 18,
+      "tags": [
+        "reference"
+      ]
+    },
+    {
+      "chainId": 71778,
+      "address": "0x5508Fc178b90a51d6a02dE0264172a32Ab95bCeA",
+      "name": "Coinbase Global Inc.",
+      "symbol": "xCOIN",
+      "decimals": 18,
+      "tags": [
+        "reference"
+      ]
+    },
+    {
+      "chainId": 71778,
+      "address": "0x2383a5EdE81d38f678a8Cc8fbFE0aEd9Bb3e7d71",
+      "name": "Copper",
+      "symbol": "xCOPPER",
+      "decimals": 18,
+      "tags": [
+        "reference"
+      ]
+    },
+    {
+      "chainId": 71778,
+      "address": "0x3a798b4959936F4d285B43f84C8230653572eBa8",
+      "name": "Corn",
+      "symbol": "xCORN",
+      "decimals": 18,
+      "tags": [
+        "reference"
+      ]
+    },
+    {
+      "chainId": 71778,
+      "address": "0xb5025279B904147DD0c4980a97D58984F994d739",
+      "name": "Alphabet Inc.",
+      "symbol": "xGOOGL",
+      "decimals": 18,
+      "tags": [
+        "reference"
+      ]
+    },
+    {
+      "chainId": 71778,
+      "address": "0x6e9967cDB4A7AF5560D32cF4f8f963E15c3B1bE5",
+      "name": "Meta Platforms Inc.",
+      "symbol": "xMETA",
+      "decimals": 18,
+      "tags": [
+        "reference"
+      ]
+    },
+    {
+      "chainId": 71778,
+      "address": "0xa11b9ab7a6b026D87Ce1A2F52ACd9bBda449ECED",
+      "name": "Microsoft Corporation",
+      "symbol": "xMSFT",
+      "decimals": 18,
+      "tags": [
+        "reference"
+      ]
+    },
+    {
+      "chainId": 71778,
+      "address": "0x7a8D50599c9594D1fA98fC52242B1b9c11370Cf2",
+      "name": "Nasdaq 100",
+      "symbol": "xNDX",
+      "decimals": 18,
+      "tags": [
+        "reference"
+      ]
+    },
+    {
+      "chainId": 71778,
+      "address": "0x56EAf7643D96BE44E99e0AD7a77363130Cbf1414",
+      "name": "Natural Gas",
+      "symbol": "xNG",
+      "decimals": 18,
+      "tags": [
+        "reference"
+      ]
+    },
+    {
+      "chainId": 71778,
+      "address": "0x1B680cD7b1C0bA9e948c85446456F51eB13c3A98",
+      "name": "NVIDIA Corporation",
+      "symbol": "xNVDA",
+      "decimals": 18,
+      "tags": [
+        "reference"
+      ]
+    },
+    {
+      "chainId": 71778,
+      "address": "0xE8c1BdEf3d40Cd24d51eF2eD5609442327f664a8",
+      "name": "S&P 500",
+      "symbol": "xSPX",
+      "decimals": 18,
+      "tags": [
+        "reference"
+      ]
+    },
+    {
+      "chainId": 71778,
+      "address": "0x4599Caf10A8bFDfa996C0b22bc4E9a4608656b99",
+      "name": "Tesla Inc.",
+      "symbol": "xTSLA",
+      "decimals": 18,
+      "tags": [
+        "reference"
+      ]
+    },
+    {
+      "chainId": 71778,
+      "address": "0x6c0EFD58B6d6444465C409045fD28F3F5B8872C7",
+      "name": "Wheat",
+      "symbol": "xWHEAT",
+      "decimals": 18,
+      "tags": [
+        "reference"
+      ]
+    },
+    {
+      "chainId": 71778,
+      "address": "0xD7A2808b92162F0174c8754674b0f9f16aFd0bd5",
+      "name": "WTI Crude Oil",
+      "symbol": "xWTI",
+      "decimals": 18,
+      "tags": [
+        "reference"
+      ]
+    },
+    {
+      "chainId": 71778,
+      "address": "0x4B66a3F453bb322DA703336aB83B4688a5753170",
+      "name": "Silver",
+      "symbol": "xXAG",
+      "decimals": 18,
+      "tags": [
+        "reference"
+      ]
+    },
+    {
+      "chainId": 71778,
+      "address": "0xD030f25E7be1Dd4DAF7053dcE0AB872e9bA3B50B",
+      "name": "Gold",
+      "symbol": "xXAU",
+      "decimals": 18,
+      "tags": [
+        "reference"
+      ]
+    },
+    {
+      "chainId": 71777,
+      "address": "0xA284d9A8836f146ed83c09C9084c7aE68d0FafdA",
+      "name": "Wrapped Kinta",
+      "symbol": "WKNTA",
+      "decimals": 18,
+      "tags": [
+        "wrapped"
+      ]
+    },
+    {
+      "chainId": 71777,
+      "address": "0x48B885969977Dd9B6bf6EE5AA9Bbc6ea078f3e31",
+      "name": "Dai Stablecoin",
+      "symbol": "DAI",
+      "decimals": 18,
+      "tags": [
+        "mirror"
+      ]
+    },
+    {
+      "chainId": 71777,
+      "address": "0x1428bC07cf0977fF16d8Bb9aA03fc3b948ee297a",
+      "name": "Frax",
+      "symbol": "FRAX",
+      "decimals": 18,
+      "tags": [
+        "mirror"
+      ]
+    },
+    {
+      "chainId": 71777,
+      "address": "0xEF75636E2853C85fD53D5e6BB58dCe19Fe102430",
+      "name": "USD Coin",
+      "symbol": "USDC",
+      "decimals": 6,
+      "tags": [
+        "mirror"
+      ]
+    },
+    {
+      "chainId": 71777,
+      "address": "0x7d3024A3351F276291692aa6C3EeCc04142F77Fb",
+      "name": "Global Dollar",
+      "symbol": "USDG",
+      "decimals": 18,
+      "tags": [
+        "mirror"
+      ]
+    },
+    {
+      "chainId": 71777,
+      "address": "0xd1406608e334563E9698039c036692a98C39F608",
+      "name": "Tether USD",
+      "symbol": "USDT",
+      "decimals": 6,
+      "tags": [
+        "mirror"
+      ]
+    },
+    {
+      "chainId": 71777,
+      "address": "0x894B8aB7E608b5E99E42bF6490ed32bbEAcA72a4",
+      "name": "Wrapped Bitcoin",
+      "symbol": "WBTC",
+      "decimals": 8,
+      "tags": [
+        "mirror"
+      ]
+    },
+    {
+      "chainId": 71777,
+      "address": "0x995495C84e04C0097564944F977E8D29d85055Cd",
+      "name": "Apple Inc.",
+      "symbol": "xAAPL",
+      "decimals": 18,
+      "tags": [
+        "reference"
+      ]
+    },
+    {
+      "chainId": 71777,
+      "address": "0x05798E1C7Ee0bb6bEAD9c5b7af6aEd4034Da3781",
+      "name": "Amazon.com Inc.",
+      "symbol": "xAMZN",
+      "decimals": 18,
+      "tags": [
+        "reference"
+      ]
+    },
+    {
+      "chainId": 71777,
+      "address": "0x02AB65f520Ec99E37113488E328aEC3701CBF1dA",
+      "name": "Brent Crude Oil",
+      "symbol": "xBRENT",
+      "decimals": 18,
+      "tags": [
+        "reference"
+      ]
+    },
+    {
+      "chainId": 71777,
+      "address": "0x5508Fc178b90a51d6a02dE0264172a32Ab95bCeA",
+      "name": "Coinbase Global Inc.",
+      "symbol": "xCOIN",
+      "decimals": 18,
+      "tags": [
+        "reference"
+      ]
+    },
+    {
+      "chainId": 71777,
+      "address": "0x2383a5EdE81d38f678a8Cc8fbFE0aEd9Bb3e7d71",
+      "name": "Copper",
+      "symbol": "xCOPPER",
+      "decimals": 18,
+      "tags": [
+        "reference"
+      ]
+    },
+    {
+      "chainId": 71777,
+      "address": "0x3a798b4959936F4d285B43f84C8230653572eBa8",
+      "name": "Corn",
+      "symbol": "xCORN",
+      "decimals": 18,
+      "tags": [
+        "reference"
+      ]
+    },
+    {
+      "chainId": 71777,
+      "address": "0xb5025279B904147DD0c4980a97D58984F994d739",
+      "name": "Alphabet Inc.",
+      "symbol": "xGOOGL",
+      "decimals": 18,
+      "tags": [
+        "reference"
+      ]
+    },
+    {
+      "chainId": 71777,
+      "address": "0x6e9967cDB4A7AF5560D32cF4f8f963E15c3B1bE5",
+      "name": "Meta Platforms Inc.",
+      "symbol": "xMETA",
+      "decimals": 18,
+      "tags": [
+        "reference"
+      ]
+    },
+    {
+      "chainId": 71777,
+      "address": "0xa11b9ab7a6b026D87Ce1A2F52ACd9bBda449ECED",
+      "name": "Microsoft Corporation",
+      "symbol": "xMSFT",
+      "decimals": 18,
+      "tags": [
+        "reference"
+      ]
+    },
+    {
+      "chainId": 71777,
+      "address": "0x7a8D50599c9594D1fA98fC52242B1b9c11370Cf2",
+      "name": "Nasdaq 100",
+      "symbol": "xNDX",
+      "decimals": 18,
+      "tags": [
+        "reference"
+      ]
+    },
+    {
+      "chainId": 71777,
+      "address": "0x56EAf7643D96BE44E99e0AD7a77363130Cbf1414",
+      "name": "Natural Gas",
+      "symbol": "xNG",
+      "decimals": 18,
+      "tags": [
+        "reference"
+      ]
+    },
+    {
+      "chainId": 71777,
+      "address": "0x1B680cD7b1C0bA9e948c85446456F51eB13c3A98",
+      "name": "NVIDIA Corporation",
+      "symbol": "xNVDA",
+      "decimals": 18,
+      "tags": [
+        "reference"
+      ]
+    },
+    {
+      "chainId": 71777,
+      "address": "0xE8c1BdEf3d40Cd24d51eF2eD5609442327f664a8",
+      "name": "S&P 500",
+      "symbol": "xSPX",
+      "decimals": 18,
+      "tags": [
+        "reference"
+      ]
+    },
+    {
+      "chainId": 71777,
+      "address": "0x4599Caf10A8bFDfa996C0b22bc4E9a4608656b99",
+      "name": "Tesla Inc.",
+      "symbol": "xTSLA",
+      "decimals": 18,
+      "tags": [
+        "reference"
+      ]
+    },
+    {
+      "chainId": 71777,
+      "address": "0x6c0EFD58B6d6444465C409045fD28F3F5B8872C7",
+      "name": "Wheat",
+      "symbol": "xWHEAT",
+      "decimals": 18,
+      "tags": [
+        "reference"
+      ]
+    },
+    {
+      "chainId": 71777,
+      "address": "0xD7A2808b92162F0174c8754674b0f9f16aFd0bd5",
+      "name": "WTI Crude Oil",
+      "symbol": "xWTI",
+      "decimals": 18,
+      "tags": [
+        "reference"
+      ]
+    },
+    {
+      "chainId": 71777,
+      "address": "0x4B66a3F453bb322DA703336aB83B4688a5753170",
+      "name": "Silver",
+      "symbol": "xXAG",
+      "decimals": 18,
+      "tags": [
+        "reference"
+      ]
+    },
+    {
+      "chainId": 71777,
+      "address": "0xD030f25E7be1Dd4DAF7053dcE0AB872e9bA3B50B",
+      "name": "Gold",
+      "symbol": "xXAU",
+      "decimals": 18,
+      "tags": [
+        "reference"
+      ]
+    }
+  ]
+}
