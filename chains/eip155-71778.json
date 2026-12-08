@@ -1,0 +1,25 @@
+{
+  "name": "KintaChain Mainnet",
+  "chain": "KINTA",
+  "rpc": [
+    "https://rpc.kinta.network",
+    "https://rpc2.kinta.network"
+  ],
+  "faucets": [],
+  "nativeCurrency": {
+    "name": "KINTA",
+    "symbol": "KINTA",
+    "decimals": 18
+  },
+  "infoURL": "https://kinta.network",
+  "shortName": "kinta",
+  "chainId": 71778,
+  "networkId": 71778,
+  "explorers": [
+    {
+      "name": "KintaChain Explorer",
+      "url": "https://explorer.kinta.network",
+      "standard": "EIP3091"
+    }
+  ]
+}

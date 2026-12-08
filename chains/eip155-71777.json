@@ -1,0 +1,27 @@
+{
+  "name": "KintaChain Testnet",
+  "chain": "KINTA",
+  "rpc": [
+    "https://rpctest.kinta.network",
+    "https://rpctest2.kinta.network"
+  ],
+  "faucets": [
+    "https://kinta.network/faucet"
+  ],
+  "nativeCurrency": {
+    "name": "KINTA",
+    "symbol": "KINTA",
+    "decimals": 18
+  },
+  "infoURL": "https://kinta.network",
+  "shortName": "tkinta",
+  "chainId": 71777,
+  "networkId": 71777,
+  "explorers": [
+    {
+      "name": "KintaChain web explorer (testnet)",
+      "url": "https://kinta.network/explorer/testnet",
+      "standard": "none"
+    }
+  ]
+}
