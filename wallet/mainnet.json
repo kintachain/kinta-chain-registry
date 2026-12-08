@@ -1,0 +1,16 @@
+{
+  "chainId": "0x11862",
+  "chainName": "KintaChain Mainnet",
+  "nativeCurrency": {
+    "name": "KINTA",
+    "symbol": "KINTA",
+    "decimals": 18
+  },
+  "rpcUrls": [
+    "https://rpc.kinta.network",
+    "https://rpc2.kinta.network"
+  ],
+  "blockExplorerUrls": [
+    "https://explorer.kinta.network"
+  ]
+}

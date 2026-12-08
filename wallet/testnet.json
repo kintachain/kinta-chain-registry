@@ -1,0 +1,16 @@
+{
+  "chainId": "0x11861",
+  "chainName": "KintaChain Testnet",
+  "nativeCurrency": {
+    "name": "KINTA",
+    "symbol": "KINTA",
+    "decimals": 18
+  },
+  "rpcUrls": [
+    "https://rpctest.kinta.network",
+    "https://rpctest2.kinta.network"
+  ],
+  "blockExplorerUrls": [
+    "https://kinta.network/explorer/testnet"
+  ]
+}
