@@ -1,0 +1,13 @@
+{
+  "name": "kinta-chain-registry",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Network settings, contract addresses and token list for KintaChain",
+  "type": "module",
+  "license": "MIT",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "test": "node --test test/registry.test.mjs",
+    "verify": "node scripts/verify.mjs"
+  }
+}
